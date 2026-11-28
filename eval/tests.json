@@ -1,0 +1,17 @@
+[
+    {
+        "query": "What is the lot number and expiration date?",
+        "expected_doc_types": ["Certificate of Quality"],
+        "expected_answer_keypoints": ["lot number", "expiration date"]
+    },
+    {
+        "query": "What materials are used in the packaging components?",
+        "expected_doc_types": ["Packaging Specification", "Material Description"],
+        "expected_answer_keypoints": ["packaging materials"]
+    },
+    {
+        "query": "What are the required storage conditions for this product?",
+        "expected_doc_types": ["Cover Letter"],
+        "expected_answer_keypoints": ["temperature", "recommended", "storage"]
+    }
+]

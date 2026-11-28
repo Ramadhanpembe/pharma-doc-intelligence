@@ -1,0 +1,19 @@
+# python
+.venv/
+__pycache__
+*.pyc
+.pytest_cache
+
+# local models (several GB, pulled with `docintel download`)
+models/
+*.gguf
+
+# app output
+exports/
+.gradio/
+
+# notebooks
+.ipynb_checkpoints/
+
+# os
+.DS_Store
